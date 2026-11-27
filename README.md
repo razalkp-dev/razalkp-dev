@@ -1,6 +1,6 @@
 ### Razal K.P.
 
-Software & web developer at [Grobe Technologies](https://flexipackuae.com). Higher secondary science student based in Thamarassery, Kerala.
+Software & web developer at [Grobe Technologies](http://grobe.in). Higher secondary science student based in Thamarassery, Kerala.
 
 I build web systems, operations dispatch tools, and IoT interfaces with Next.js, React, TypeScript, and ESP32 microcontrollers.
 
